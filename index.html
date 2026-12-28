@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>김하늘 | 자기소개</title>
+<style>
+  :root {
+    --bg: #f5f5f7;
+    --card: #ffffff;
+    --ink: #1d1d1f;
+    --muted: #6e6e73;
+    --accent: #0071e3;
+    --line: #d2d2d7;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { font-size: 20px; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
+    line-height: 1.45;
+    letter-spacing: -0.01em;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: clamp(2rem, 6vw, 5rem) clamp(1.25rem, 4vw, 3rem) clamp(2.5rem, 5vw, 4rem);
+  }
+
+  header {
+    display: flex;
+    align-items: center;
+    gap: clamp(1.5rem, 4vw, 3rem);
+    padding: clamp(2rem, 5vw, 4.5rem) 0 clamp(1.75rem, 3vw, 2.75rem);
+    margin-bottom: clamp(2rem, 5vw, 4rem);
+  }
+
+  .profile {
+    display: block;
+    flex: 0 0 auto;
+    width: clamp(9rem, 18vw, 13rem);
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 50%;
+    background: #e8e8ed;
+  }
+
+  .eyebrow {
+    margin: 0 0 1rem;
+    font-size: clamp(1rem, 1.6vw, 1.25rem);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--muted);
+  }
+
+  h1 {
+    margin: 0;
+    font-size: clamp(2.75rem, 7vw, 6rem);
+    line-height: 1;
+    font-weight: 700;
+    letter-spacing: -0.045em;
+  }
+
+  .subtitle {
+    margin: 0.4em 0 0;
+    font-size: clamp(1.5rem, 3.2vw, 2.5rem);
+    font-weight: 500;
+    color: #3a3a3c;
+    letter-spacing: -0.02em;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(1rem, 2vw, 1.75rem);
+  }
+
+  .card:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: clamp(1.75rem, 4vw, 3.5rem);
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+  }
+
+  .card--accent {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+
+  .card--accent .num { color: #b9d3f5; }
+
+  .card--accent .statement {
+    font-size: clamp(1.5rem, 2.6vw, 2.25rem);
+  }
+
+  .note {
+    margin: 0.9rem 0 0;
+    font-size: clamp(1rem, 1.8vw, 1.2rem);
+    line-height: 1.5;
+    color: #dce8f5;
+  }
+
+  .num {
+    margin: 0 0 1.25rem;
+    font-size: clamp(1rem, 1.6vw, 1.35rem);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--muted);
+  }
+
+  .facts {
+    list-style: none;
+    margin: 1.25rem 0 0;
+    padding: 0;
+    display: grid;
+    gap: 1rem;
+  }
+
+  .facts li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    padding: 1.1rem 0;
+    border-bottom: 1px solid #e8e8ed;
+  }
+
+  .facts li:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+
+  .fact-label {
+    flex: 0 0 auto;
+    font-size: clamp(1.1rem, 2vw, 1.5rem);
+    font-weight: 500;
+    color: var(--muted);
+  }
+
+  .fact-value {
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    font-weight: 600;
+    text-align: right;
+  }
+
+  .statement {
+    margin: 0;
+    font-size: clamp(1.75rem, 3vw, 2.75rem);
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.035em;
+  }
+
+  .card:last-child .statement {
+    font-size: clamp(2.25rem, 5vw, 4.5rem);
+  }
+
+  footer {
+    margin-top: clamp(2rem, 4vw, 3rem);
+    font-size: clamp(0.9rem, 1.6vw, 1.1rem);
+    color: var(--muted);
+  }
+
+  footer p {
+    margin: 0 0 1.25rem;
+  }
+
+  .blog-button {
+    display: inline-block;
+    padding: 0.85rem 1.6rem;
+    border-radius: 999px;
+    background: var(--accent);
+    color: #ffffff;
+    font-size: clamp(1rem, 1.8vw, 1.2rem);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    text-decoration: none;
+  }
+
+  .blog-button:hover {
+    background: #0696ed;
+  }
+
+  .blog-button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  @media (max-width: 900px) {
+    .grid { grid-template-columns: 1fr; }
+    .card:last-child { grid-column: auto; }
+  }
+
+  @media (max-width: 640px) {
+    html { font-size: 18px; }
+    header { flex-direction: column; align-items: flex-start; }
+  }
+
+  @media print {
+    body { background: #ffffff; }
+    .card { box-shadow: none; break-inside: avoid; }
+    header { break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <img class="profile" src="img/photo.jpg" alt="김하늘">
+      <div>
+        <p class="eyebrow">01 · 이름과 소개</p>
+        <h1>김하늘</h1>
+        <p class="subtitle">교육 운영 3년차</p>
+      </div>
+    </header>
+
+    <main>
+      <div class="grid">
+        <section class="card" aria-labelledby="experience">
+          <h2 class="num" id="experience">02 · 주요 경험</h2>
+          <ul class="facts">
+            <li>
+              <span class="fact-label">전공</span>
+              <span class="fact-value">경영학</span>
+            </li>
+            <li>
+              <span class="fact-label">운영</span>
+              <span class="fact-value">교육 일정 관리</span>
+            </li>
+            <li>
+              <span class="fact-label">섭외</span>
+              <span class="fact-value">강사 섭외</span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="card card--accent" aria-labelledby="ai-task">
+          <h2 class="num" id="ai-task">03 · AI에게 맡기고 싶은 일</h2>
+          <p class="statement">매달 가계부 쓰기</p>
+          <p class="note">매달 반복되는 가계부 쓰기를 AI에게 맡기는 일을 원해요.</p>
+        </section>
+
+        <section class="card" aria-labelledby="app">
+          <h2 class="num" id="app">04 · 만들고 싶은 앱</h2>
+          <p class="statement">결제 문자를 붙여 넣으면 가계부가 되는 앱</p>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <p>외부 라이브러리 없이 만든 단일 HTML 페이지입니다.</p>
+      <a class="blog-button" href="https://blog.naver.com/dhlee0725" target="_blank" rel="noopener noreferrer">내 블로그</a>
+    </footer>
+  </div>
+</body>
+</html>
